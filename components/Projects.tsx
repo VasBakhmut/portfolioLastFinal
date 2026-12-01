@@ -1,6 +1,6 @@
 'use client'
 
-import { useState } from 'react'
+import { useState, useSyncExternalStore } from 'react'
 import Image from 'next/image'
 import { motion, AnimatePresence } from 'framer-motion'
 import { ScrollReveal } from '@/components/ui/ScrollReveal'
@@ -118,17 +118,44 @@ const DEFAULT_CAT = {
 	bd: 'var(--cat-land-bd)',
 }
 
-const PAGE_SIZE = 3
+const PAGE_SIZE_DESKTOP = 6
+const PAGE_SIZE_MOBILE = 3
+const MOBILE_QUERY = '(max-width: 580px)'
+
+// Server renders the desktop count; phones switch to 3 right after hydration.
+function subscribeMobile(onChange: () => void) {
+	const mq = window.matchMedia(MOBILE_QUERY)
+	mq.addEventListener('change', onChange)
+	return () => mq.removeEventListener('change', onChange)
+}
+function useIsMobile() {
+	return useSyncExternalStore(
+		subscribeMobile,
+		() => window.matchMedia(MOBILE_QUERY).matches,
+		() => false,
+	)
+}
+
+// Price is entered as a bare amount ("300"); legacy text like "~$900 AUD" is shown as is.
+function formatPrice(price: string) {
+	const raw = price.trim().replace(/[,\s]/g, '')
+	if (/^\d+(\.\d+)?$/.test(raw)) {
+		return `$${Number(raw).toLocaleString('en-AU')} AUD`
+	}
+	return price
+}
 
 export function Projects({
 	projects: projectsProp,
 }: {
 	projects: ProjectWithPrice[]
 }) {
-	const [visibleCount, setVisibleCount] = useState(PAGE_SIZE)
+	const PAGE_SIZE = useIsMobile() ? PAGE_SIZE_MOBILE : PAGE_SIZE_DESKTOP
+	const [extraPages, setExtraPages] = useState(0)
+	const visibleCount = PAGE_SIZE * (1 + extraPages)
 	const visible = projectsProp.slice(0, visibleCount)
 	const canShowMore = visibleCount < projectsProp.length
-	const canShowLess = visibleCount > PAGE_SIZE
+	const canShowLess = extraPages > 0
 
 	return (
 		<section
@@ -234,11 +261,7 @@ export function Projects({
 							>
 								{canShowMore && (
 									<button
-										onClick={() =>
-											setVisibleCount(c =>
-												Math.min(c + PAGE_SIZE, projectsProp.length),
-											)
-										}
+										onClick={() => setExtraPages(n => n + 1)}
 										className='btn-outline'
 									>
 										Show More
@@ -258,9 +281,7 @@ export function Projects({
 								)}
 								{canShowLess && (
 									<button
-										onClick={() =>
-											setVisibleCount(c => Math.max(c - PAGE_SIZE, PAGE_SIZE))
-										}
+										onClick={() => setExtraPages(n => Math.max(n - 1, 0))}
 										className='btn-outline'
 										style={{ opacity: 0.7 }}
 									>
@@ -345,7 +366,7 @@ function ProjectCard({ project: p }: { project: ProjectWithPrice }) {
 							border: `1px solid ${p.placeholder ? 'rgba(255,255,255,0.15)' : 'var(--accent)'}`,
 						}}
 					>
-						{p.placeholder ? 'Coming Soon' : p.price}
+						{p.placeholder ? 'Coming Soon' : formatPrice(p.price)}
 					</div>
 				)}
 				{!p.placeholder && (
