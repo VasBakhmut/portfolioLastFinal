@@ -6,7 +6,7 @@ businesses grow online.
 
 ## About
 
-Vasyl Bakhmut (founder of Vasdev) is a full-stack web developer and AI automation
+Vasyl Bakhmut (founder of VasDev) is a full-stack web developer and AI automation
 specialist based in Cheltenham, Melbourne VIC 3192, Australia.
 With a background in construction project management over 12 years and 3+ years
 in software development, Vasyl builds custom websites, AI chatbots,
@@ -64,9 +64,9 @@ Based in Melbourne, working with clients across Australia (remote-first).
 - SEO Care Plan (weekly SEO reports + optimisation): from $199/month
 - GEO / AI Search Optimisation (ongoing): from $399/month
 
-## Selected client websites built by Vasdev
+## Selected client websites built by VasDev
 
-- [serhiio.ph](https://serhiiophotography.com.au/) — fashion and street fashion photographer, Sydney
+- [Serhii O Photography](https://serhiiophotography.com.au/) — fashion and street fashion photographer, Sydney
 - [Live Taste](https://livetaste.com.au/) — online shop for Ukrainian borscht and fruit rolls, shipped Australia-wide
 - [Orh Torah Chabad Community](https://www.orhtorah.au/) — Jewish community website, Melbourne
 - [Balance With Maksym](https://www.balancewithmaksym.com.au/) — therapeutic massage, Sydney

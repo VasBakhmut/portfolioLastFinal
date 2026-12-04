@@ -190,7 +190,7 @@ export function Projects({
 							</h2>
 						</div>
 						<a
-							href='https://github.com/vasylbakhmut'
+							href='https://github.com/VasBakhmut'
 							target='_blank'
 							rel='noopener noreferrer'
 							className='btn-outline'

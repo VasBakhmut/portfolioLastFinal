@@ -7,7 +7,7 @@ import { GUIDES } from "@/lib/guides-data";
 const url = "https://www.vasdev.au/guides";
 
 export const metadata: Metadata = {
-  title: { absolute: "Website Guides for Australian Small Businesses | Vasdev" },
+  title: { absolute: "Website Guides for Australian Small Businesses | VasDev" },
   description:
     "Plain-English guides for Australian small businesses: website costs, how to choose a web developer, and WordPress vs Shopify vs a custom website.",
   alternates: { canonical: url },
@@ -17,6 +17,12 @@ export const metadata: Metadata = {
     url,
     type: "website",
     locale: "en_AU",
+    siteName: "VasDev",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Website Guides for Australian Small Businesses",
+    description: "Website costs, choosing a web developer, and picking the right platform.",
   },
 };
 

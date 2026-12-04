@@ -28,9 +28,9 @@ export const GUIDES: Guide[] = [
   {
     slug: "how-much-does-a-website-cost-in-australia",
     title: "How Much Does a Small Business Website Cost in Australia? (2026)",
-    seoTitle: "Website Cost in Australia for Small Business (2026) | Vasdev",
+    seoTitle: "Website Cost in Australia for Small Business (2026) | VasDev",
     description:
-      "What small business websites typically cost in Australia in 2026: agency and freelancer price ranges, Shopify and ecommerce costs, ongoing fees, and what Vasdev charges from $299.",
+      "What small business websites typically cost in Australia in 2026: agency and freelancer price ranges, Shopify and ecommerce costs, ongoing fees, and what VasDev charges from $299.",
     h1: "How Much Does a Small Business Website Cost in Australia?",
     intro:
       "Prices for a small business website in Australia run from a few hundred dollars to tens of thousands. This guide covers what drives the price, what published ranges look like in 2026 and what to budget after launch.",
@@ -73,7 +73,7 @@ export const GUIDES: Guide[] = [
         ],
       },
       {
-        heading: "What Vasdev charges",
+        heading: "What VasDev charges",
         paragraphs: [
           "I publish starting prices so you can plan before we talk: websites from $299, Shopify stores from $599, custom ecommerce from $799, AI chatbots and automation from $99, and ongoing GEO and AI search optimisation from $399 per month.",
           "These are starting prices. The final quote depends on scope and is agreed in writing before any work begins.",
@@ -98,11 +98,11 @@ export const GUIDES: Guide[] = [
       },
       {
         q: "What ongoing costs should I budget for?",
-        a: "At minimum, a domain name and hosting, plus security updates and occasional edits. If you want to be found in search, add SEO. Care plans from $59 per month cover hosting, backups and minor edits with Vasdev.",
+        a: "At minimum, a domain name and hosting, plus security updates and occasional edits. If you want to be found in search, add SEO. Care plans from $59 per month cover hosting, backups and minor edits with VasDev.",
       },
       {
         q: "How much does an online store cost in Australia?",
-        a: "Published ranges for ecommerce start from around $5,000 at agencies. A Shopify store set up by a specialist freelancer can cost much less: Vasdev Shopify stores start from $599, plus Shopify's own monthly subscription paid directly to Shopify.",
+        a: "Published ranges for ecommerce start from around $5,000 at agencies. A Shopify store set up by a specialist freelancer can cost much less: VasDev Shopify stores start from $599, plus Shopify's own monthly subscription paid directly to Shopify.",
       },
     ],
     related: [
@@ -115,7 +115,7 @@ export const GUIDES: Guide[] = [
   {
     slug: "how-to-choose-a-web-developer-small-business-australia",
     title: "How to Choose a Web Developer for Your Small Business in Australia",
-    seoTitle: "How to Choose a Web Developer in Australia | Vasdev",
+    seoTitle: "How to Choose a Web Developer in Australia | VasDev",
     description:
       "A practical checklist for choosing a web developer in Australia: freelancer or agency, what to check in a portfolio, which questions to ask, and the red flags to avoid.",
     h1: "How to Choose a Web Developer for Your Small Business in Australia",
@@ -197,7 +197,7 @@ export const GUIDES: Guide[] = [
   {
     slug: "wordpress-vs-shopify-vs-custom-website-australia",
     title: "WordPress vs Shopify vs a Custom Website: Which Is Right for Your Australian Business?",
-    seoTitle: "WordPress vs Shopify vs Custom Website in Australia | Vasdev",
+    seoTitle: "WordPress vs Shopify vs Custom Website in Australia | VasDev",
     description:
       "A plain-English comparison of WordPress, Shopify and a custom-built website for Australian small businesses: cost, speed, SEO, ease of editing, and which one suits a brochure site or an online store.",
     h1: "WordPress vs Shopify vs a Custom Website for Your Australian Business",
@@ -255,7 +255,7 @@ export const GUIDES: Guide[] = [
       },
       {
         q: "How much does a Shopify store cost to set up in Australia?",
-        a: "Vasdev Shopify stores start from $599, plus Shopify's own monthly subscription paid directly to Shopify. Agency quotes for larger stores are commonly much higher.",
+        a: "VasDev Shopify stores start from $599, plus Shopify's own monthly subscription paid directly to Shopify. Agency quotes for larger stores are commonly much higher.",
       },
     ],
     related: [
@@ -267,7 +267,7 @@ export const GUIDES: Guide[] = [
   {
     slug: "ai-search-optimisation-geo-guide-australia",
     title: "AI Search Optimisation (GEO): A Practical Guide for Australian Businesses",
-    seoTitle: "AI Search Optimisation (GEO) Guide Australia | Vasdev",
+    seoTitle: "AI Search Optimisation (GEO) Guide Australia | VasDev",
     description: "What AI search optimisation (GEO) is, how AI tools decide which businesses to name, and the practical steps an Australian business can take.",
     h1: "AI Search Optimisation (GEO): What Australian Businesses Can Do",
     intro: "More people now ask ChatGPT, Perplexity or Google's AI for a recommendation instead of scrolling through a list of links, and those tools name only a few businesses in each answer. Whether yours is one of them depends partly on things you control.",
@@ -313,7 +313,7 @@ export const GUIDES: Guide[] = [
         ],
       },
       {
-        heading: "What Vasdev does",
+        heading: "What VasDev does",
         paragraphs: [
           "I start with an AI-readiness check of your site and online presence, rewrite the key pages and FAQs so the answers are easy to quote, and track which tools mention you. Ongoing GEO work starts from $399 per month, and I do not promise placement in any AI answer.",
         ],
@@ -334,7 +334,7 @@ export const GUIDES: Guide[] = [
   {
     slug: "business-automation-small-business-australia",
     title: "Business Automation for Small Businesses: 10 Tasks You Can Automate",
-    seoTitle: "Business Automation for Small Business Australia | Vasdev",
+    seoTitle: "Business Automation for Small Business Australia | VasDev",
     description: "Ten repetitive small business tasks that can be automated, what they cost to set up, and how to decide whether business automation is worth it for you.",
     h1: "Business Automation for Small Business: 10 Tasks You Can Automate",
     intro: "Most small businesses lose hours each week to admin that follows the same steps every time. Business automation hands those steps to software.",
@@ -380,12 +380,12 @@ export const GUIDES: Guide[] = [
       {
         heading: "What it costs",
         paragraphs: [
-          "Costs vary with how many tools are involved. At Vasdev, AI chatbots and simple automations start from $99, and custom business software starts from $499, both at a fixed price agreed before work begins.",
+          "Costs vary with how many tools are involved. At VasDev, AI chatbots and simple automations start from $99, and custom business software starts from $499, both at a fixed price agreed before work begins.",
         ],
       },
     ],
     faqs: [
-      { q: "How much does business automation cost for a small business?", a: "A simple automation or chatbot can start from about $99 with Vasdev, while larger custom tools start from $499. The final price depends on what needs to connect and how many steps are involved." },
+      { q: "How much does business automation cost for a small business?", a: "A simple automation or chatbot can start from about $99 with VasDev, while larger custom tools start from $499. The final price depends on what needs to connect and how many steps are involved." },
       { q: "Do I need to change the software I already use?", a: "Usually not. Most automation connects tools you already have, such as your website, email, accounting software and spreadsheets." },
       { q: "Will my customers notice that something is automated?", a: "They notice good automation as fast, consistent replies. It works best when the messages are written in your normal voice and a person takes over for anything complicated." },
       { q: "Is automation worth it for a very small business?", a: "It can be, if a few repeated tasks take up hours each week. I estimate the time saving with you before you pay for anything." },
@@ -399,7 +399,7 @@ export const GUIDES: Guide[] = [
   {
     slug: "ecommerce-website-cost-australia",
     title: "How Much Does an Ecommerce Website Cost in Australia? (2026)",
-    seoTitle: "Ecommerce Website Cost in Australia (2026) | Vasdev",
+    seoTitle: "Ecommerce Website Cost in Australia (2026) | VasDev",
     description: "What an online store costs in Australia in 2026: Shopify, custom builds and agency ranges, plus the running costs that surprise new store owners.",
     h1: "How Much Does an Ecommerce Website Cost in Australia?",
     intro: "The price of an online store depends far more on what you sell and how you sell it than on where you are.",
@@ -441,16 +441,16 @@ export const GUIDES: Guide[] = [
         ],
       },
       {
-        heading: "What Vasdev charges",
+        heading: "What VasDev charges",
         paragraphs: [
           "Shopify stores start from $599 AUD, and custom ecommerce builds from $799 AUD for up to 50 products, with cart, checkout and an Australian payment gateway. The Shopify subscription is separate and paid to Shopify. The final price is agreed in writing before any work begins.",
         ],
       },
     ],
     faqs: [
-      { q: "How much does a Shopify store cost to set up in Australia?", a: "A basic template setup can cost a few hundred dollars, while agency work often starts around $5,000. Vasdev Shopify stores start from $599, plus Shopify's own monthly subscription." },
+      { q: "How much does a Shopify store cost to set up in Australia?", a: "A basic template setup can cost a few hundred dollars, while agency work often starts around $5,000. VasDev Shopify stores start from $599, plus Shopify's own monthly subscription." },
       { q: "Do I need a developer to build an online store?", a: "Not always. Simple stores can be set up by the owner. A developer helps when you want a polished design, correct GST and shipping settings, or a faster launch." },
-      { q: "What are the ongoing costs of an online store?", a: "The platform subscription, card payment fees, a domain, paid apps and your own time for products. A care plan from $59 per month with Vasdev can cover hosting, backups and small edits on custom sites." },
+      { q: "What are the ongoing costs of an online store?", a: "The platform subscription, card payment fees, a domain, paid apps and your own time for products. A care plan from $59 per month with VasDev can cover hosting, backups and small edits on custom sites." },
       { q: "Can I add products myself after launch?", a: "Yes. I show you how to add and edit products, so you do not need a developer for everyday changes." },
     ],
     related: [
@@ -462,7 +462,7 @@ export const GUIDES: Guide[] = [
   {
     slug: "hire-shopify-developer-melbourne",
     title: "How to Hire a Shopify Developer in Melbourne (and What It Costs)",
-    seoTitle: "Hire a Shopify Developer in Melbourne | Costs | Vasdev",
+    seoTitle: "Hire a Shopify Developer in Melbourne | Costs | VasDev",
     description: "What a Shopify developer does, what to ask before you hire one in Melbourne, typical prices, and whether you need a local developer at all.",
     h1: "How to Hire a Shopify Developer in Melbourne",
     intro: "Shopify developers range from people who set up a template in a day to agencies that build custom features, and prices follow. Knowing which kind you need is most of the decision.",
@@ -508,14 +508,14 @@ export const GUIDES: Guide[] = [
         ],
       },
       {
-        heading: "What Vasdev does",
+        heading: "What VasDev does",
         paragraphs: [
           "Shopify stores start from $599 AUD and include your branding, your products, and checkout set up for Australia with GST and local shipping. The price is fixed and agreed in writing before any work begins.",
         ],
       },
     ],
     faqs: [
-      { q: "How much does a Shopify developer cost in Melbourne?", a: "Prices range from a few hundred dollars for a basic setup to $5,000 and more at agencies. Vasdev Shopify stores start from $599, plus Shopify's own subscription." },
+      { q: "How much does a Shopify developer cost in Melbourne?", a: "Prices range from a few hundred dollars for a basic setup to $5,000 and more at agencies. VasDev Shopify stores start from $599, plus Shopify's own subscription." },
       { q: "Should my Shopify developer be local?", a: "Not necessarily. Online calls and screen shares work well. What matters more is experience with Australian GST, shipping and payment options." },
       { q: "Who owns the Shopify store?", a: "You should. Ask for the store to be created on your own Shopify account from the start, so you keep full control if you change developers." },
       { q: "How long does it take to set up a Shopify store?", a: "A small store with a few dozen products usually takes one to two weeks, depending on how quickly you provide product details and photos." },

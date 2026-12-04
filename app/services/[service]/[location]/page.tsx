@@ -24,7 +24,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const location = getLocation(lSlug);
   if (!service || !location) return { title: "Not Found" };
 
-  const title = `${service.name} ${location.name} | ${location.state} | Vasdev`;
+  const title = `${service.name} ${location.name} | ${location.state} | VasDev`;
   const intro = SERVICE_LOCATION_INTROS[sSlug]?.[lSlug] ?? "";
   let description = "";
   for (const sentence of intro.match(/[^.]+\./g) ?? []) {
@@ -39,7 +39,8 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     title: { absolute: title },
     description,
     alternates: { canonical },
-    openGraph: { title, description, url: canonical, type: "website", locale: "en_AU" },
+    openGraph: { title, description, url: canonical, type: "website", locale: "en_AU", siteName: "VasDev" },
+    twitter: { card: "summary_large_image", title, description },
   };
 }
 

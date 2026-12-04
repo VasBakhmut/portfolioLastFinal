@@ -1,9 +1,9 @@
-# Vasdev — vasdev.au
+# VasDev — vasdev.au
 
-Source code of **[www.vasdev.au](https://www.vasdev.au)**, the website of **Vasdev**, the business of
+Source code of **[www.vasdev.au](https://www.vasdev.au)**, the website of **VasDev**, the business of
 **Vasyl Bakhmut** — a Melbourne-based full-stack web developer and AI automation specialist.
 
-Vasdev builds websites, Shopify stores and AI automation (n8n workflows, chatbots) for Australian small
+VasDev builds websites, Shopify stores and AI automation (n8n workflows, chatbots) for Australian small
 businesses, and helps them get found in Google and in AI search (SEO and GEO).
 
 ## What the site covers
@@ -32,7 +32,7 @@ Set `NEXT_PUBLIC_API_URL` to the URL of the backend API (blog posts, contact for
 
 ## Author
 
-Built by **Vasyl Bakhmut**, founder of Vasdev — Melbourne web developer & AI automation.
+Built by **Vasyl Bakhmut**, founder of VasDev — Melbourne web developer & AI automation.
 
 - Website: https://www.vasdev.au
 - LinkedIn: https://www.linkedin.com/in/vasyl-bakhmut-dev

@@ -33,7 +33,9 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
       publishedTime: guide.datePublished,
       modifiedTime: guide.dateModified,
       authors: ["Vasyl Bakhmut"],
+      siteName: "VasDev",
     },
+    twitter: { card: "summary_large_image", title: guide.title, description: guide.description },
   };
 }
 
@@ -97,7 +99,7 @@ export default async function GuidePage({ params }: Props) {
 
         <article style={{ maxWidth: 860, margin: "0 auto", padding: "2.5rem 1.5rem 3rem" }}>
           <p style={{ fontSize: "0.8rem", color: "var(--text-muted)", marginBottom: "1rem" }}>
-            By <Link href="/" style={{ color: "var(--accent)", textDecoration: "none", fontWeight: 600 }}>Vasyl Bakhmut</Link>, founder of Vasdev &#183; Updated {guide.dateModified} &#183; {guide.readTime}
+            By <Link href="/" style={{ color: "var(--accent)", textDecoration: "none", fontWeight: 600 }}>Vasyl Bakhmut</Link>, founder of VasDev &#183; Updated {guide.dateModified} &#183; {guide.readTime}
           </p>
 
           <h1

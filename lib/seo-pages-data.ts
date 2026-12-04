@@ -34,7 +34,7 @@ export const SERVICES: ServiceData[] = [
     slug: "web-design",
     name: "Web Design",
     h1: "Professional Web Design Services",
-    metaTitle: "Web Design Services Australia | Vasdev",
+    metaTitle: "Web Design Services Australia | VasDev",
     metaDescription:
       "Web design for Australian small businesses. Mobile-first, search-friendly websites from $199 AUD. Based in Melbourne, working Australia-wide.",
     intro:
@@ -67,7 +67,7 @@ export const SERVICES: ServiceData[] = [
     slug: "web-development",
     name: "Website Development",
     h1: "Website Development Services",
-    metaTitle: "Website Development Melbourne | Custom Websites | Vasdev",
+    metaTitle: "Website Development Melbourne | Custom Websites | VasDev",
     metaDescription:
       "Custom website development for Australian small businesses. Fast, mobile-friendly, search-ready websites from $299. Melbourne-based, serving Australia.",
     intro:
@@ -100,7 +100,7 @@ export const SERVICES: ServiceData[] = [
     slug: "seo-optimization",
     name: "SEO Optimisation",
     h1: "SEO Optimisation Services Australia",
-    metaTitle: "SEO Services Melbourne & Australia | Free Audit | Vasdev",
+    metaTitle: "SEO Services Melbourne & Australia | Free Audit | VasDev",
     metaDescription:
       "Technical SEO and local search optimisation for Australian businesses. Free audit and regular reporting, without an agency retainer.",
     intro:
@@ -132,7 +132,7 @@ export const SERVICES: ServiceData[] = [
     slug: "ecommerce-solutions",
     name: "Ecommerce Solutions",
     h1: "Ecommerce Website Development Australia",
-    metaTitle: "Ecommerce Website Design Australia | Online Stores | Vasdev",
+    metaTitle: "Ecommerce Website Design Australia | Online Stores | VasDev",
     metaDescription:
       "Custom ecommerce websites for Australian businesses. Shopping cart, payments, product management. From $799 AUD.",
     intro:
@@ -165,7 +165,7 @@ export const SERVICES: ServiceData[] = [
     slug: "business-web-solutions",
     name: "Business Web Solutions",
     h1: "Business Website Solutions for Australian SMBs",
-    metaTitle: "Business Website Design Australia | SMB Sites | Vasdev",
+    metaTitle: "Business Website Design Australia | SMB Sites | VasDev",
     metaDescription:
       "Website solutions for Australian SMBs. Multi-page sites, easy content editing, SEO, contact forms. From $299 AUD.",
     intro:
@@ -198,7 +198,7 @@ export const SERVICES: ServiceData[] = [
     slug: "ai-automation",
     name: "AI Chatbots & Automation",
     h1: "AI Chatbots & Automation Services",
-    metaTitle: "AI Automation Melbourne | Chatbots & Workflows | Vasdev",
+    metaTitle: "AI Automation Melbourne | Chatbots & Workflows | VasDev",
     metaDescription:
       "AI chatbots and business automation for Australian small businesses: workflows, CRM integration and less repetitive admin. From $99.",
     intro:
@@ -231,7 +231,7 @@ export const SERVICES: ServiceData[] = [
     slug: "cloud-devops",
     name: "Cloud Hosting & Deployment",
     h1: "Cloud Hosting & Deployment Services",
-    metaTitle: "Cloud Hosting Setup Melbourne | Vasdev",
+    metaTitle: "Cloud Hosting Setup Melbourne | VasDev",
     metaDescription:
       "Cloud hosting setup and automatic deployment for Australian businesses. Reliable, cost-conscious and fully managed. From $149 AUD.",
     intro:
@@ -264,7 +264,7 @@ export const SERVICES: ServiceData[] = [
     slug: "shopify-stores",
     name: "Shopify Stores",
     h1: "Shopify Store Setup & Development in Australia",
-    metaTitle: "Shopify Developer Melbourne | Stores From $599 | Vasdev",
+    metaTitle: "Shopify Developer Melbourne | Stores From $599 | VasDev",
     metaDescription:
       "Shopify store setup and customisation for Australian small businesses. Australian payments, GST and shipping configured. From $599 AUD.",
     intro:
@@ -297,7 +297,7 @@ export const SERVICES: ServiceData[] = [
     slug: "geo-ai-search-optimisation",
     name: "GEO & AI Search Optimisation",
     h1: "GEO: AI Search Optimisation for Australian Businesses",
-    metaTitle: "GEO & AI Search Optimisation Melbourne | Vasdev",
+    metaTitle: "GEO & AI Search Optimisation Melbourne | VasDev",
     metaDescription:
       "Get your business found and cited by ChatGPT, Perplexity and Google AI. GEO and AI search optimisation for Australian businesses from $399/month.",
     intro:
@@ -330,7 +330,7 @@ export const SERVICES: ServiceData[] = [
     slug: "business-software-automation",
     name: "Business Software & Automation",
     h1: "Custom Business Software & Automation in Australia",
-    metaTitle: "Business Software & Automation | From $499 | Vasdev",
+    metaTitle: "Business Software & Automation | From $499 | VasDev",
     metaDescription:
       "Custom business software and workflow automation for Australian small businesses: booking systems, client portals, dashboards and integrations. From $499 AUD.",
     intro:
