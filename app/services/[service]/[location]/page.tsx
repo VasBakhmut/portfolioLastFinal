@@ -144,7 +144,7 @@ export default async function ServiceLocationPage({ params }: Props) {
               maxWidth: 760,
             }}
           >
-            {service.name} {location.name} &#8212; {service.h1} in {location.name}
+            {service.h1} in {location.name}
           </h1>
 
           {/* Location note badge */}

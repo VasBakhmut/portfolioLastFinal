@@ -23,7 +23,7 @@ export const BLOG_POSTS: BlogPost[] = [
   },
   {
     title: "Next.js vs WordPress: Which Is Right for Your Business Site?",
-    excerpt: "A practical comparison for Melbourne and Sydney small business owners - covering performance, SEO, cost, and long-term maintainability for Australian sites.",
+    excerpt: "A practical comparison for Australian small business owners - covering performance, SEO, cost, and long-term maintainability for Australian sites.",
     readTime: "7 min read",
     date: "Coming soon",
     slug: "nextjs-vs-wordpress-australia",

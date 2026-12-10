@@ -31,43 +31,44 @@ export interface LocationData {
 
 export const SERVICES: ServiceData[] = [
   {
-    slug: "web-design",
-    name: "Web Design",
-    h1: "Professional Web Design Services",
-    metaTitle: "Web Design Services Australia | VasDev",
+    slug: "ui-ux-website-design",
+    name: "UI/UX Website Design",
+    h1: "UI/UX Website Design (Figma Mockup Only)",
+    metaTitle: "UI/UX Website Design Australia | Figma Mockup Only | VasDev",
     metaDescription:
-      "Web design for Australian small businesses. Mobile-first, search-friendly websites from $199 AUD. Based in Melbourne, working Australia-wide.",
+      "UI/UX website design for Australian small businesses: a Figma mockup only, from $199 AUD. A complete, built website is Web Design, from $299 AUD.",
     intro:
-      "A small business website should load quickly, read well on a phone and say plainly what you sell. That is what I design, for businesses in Melbourne and across Australia.",
+      "A small business website should load quickly, read well on a phone and say plainly what you sell. My UI/UX website design service is the design part only: a Figma mockup of how your pages look and are laid out. If you want the finished website built and launched as well, see Web Design, from $299.",
     h2Sections: [
       {
         heading: "Website design for small businesses on a budget",
-        body: "Agency prices put a custom website out of reach for a lot of small businesses. I work directly with clients, with no account managers in between, so a custom design starts from $199. Every site is built for phones first and for visitors who want to know what you do, what it costs and how to get in touch.",
+        body: "Agency prices put a custom design out of reach for a lot of small businesses. I work directly with clients, with no account managers in between, so a custom design of your site starts from $199. That price is for design only: the layout, colours and fonts of your main pages, agreed with you before anything is built. It does not include building, hosting or launching the site. Every design is made for phones first and for visitors who want to know what you do, what it costs and how to get in touch.",
       },
       {
         heading: "How much does web design cost in Australia?",
-        body: "Agencies commonly charge somewhere between $500 and $10,000 or more for a website, depending on its size. A freelance web designer working alone can often charge less for a similar result. My packages start at $199 for a landing page and $299 for a full business site. The price is fixed and agreed in writing before I start.",
+        body: "Agencies commonly charge somewhere between $500 and $10,000 or more for a website, depending on its size, and that price usually covers design and build together. A freelance web designer working alone can often charge less for a similar result. My design-only service starts at $199. A complete website, designed and built and ready to launch, starts at $299. The price is fixed and agreed in writing before I start.",
       },
       {
         heading: "Custom web design or a DIY builder?",
-        body: "Wix and Squarespace are fine for a hobby project. Business sites tend to run into their limits: slower pages, little control over SEO and no ownership of the code. A site I design belongs to you, loads fast and can be changed later without starting again.",
+        body: "Wix and Squarespace are fine for a hobby project. Business sites tend to run into their limits: slower pages, little control over SEO and no ownership of the code. A website I design and build belongs to you, loads fast and can be changed later without starting again.",
       },
     ],
     pricing: "landing-business-ecommerce",
     schema: "WebDesign",
     faqs: [
-      { q: "How much does website design cost in Australia?", a: "Agencies commonly charge from about $500 to $10,000 or more. My web design starts from $199 for a landing page and from $299 for a full business website. The price is fixed and agreed in writing before any work begins." },
-      { q: "How long does web design take?", a: "Most landing pages take about a week. A business website usually takes one to three weeks, depending on the scope and on how quickly I receive your content." },
-      { q: "Will my website work well on a phone?", a: "Yes. Every site is designed mobile-first, because most visitors arrive on a phone. I check each page on small screens before launch." },
-      { q: "Do I own the website after it is built?", a: "Yes. At handover you receive your code, your deployment and any accounts created for the project, so you are never locked in to me." },
+      { q: "How much does website design cost in Australia?", a: "Agencies commonly charge from about $500 to $10,000 or more for design and build together. My web design alone, with no building, starts from $199. A complete website, designed and built, starts from $299. The price is fixed and agreed in writing before any work begins." },
+      { q: "Does the $199 UI/UX website design include building the website?", a: "No. The $199 price covers a Figma mockup only: the layout, colours and fonts of your main pages, agreed with you before anything is built. Building, hosting and launching the site are not included. If you want a finished, live website, see Web Design, from $299." },
+      { q: "How long does web design take?", a: "Most designs take about a week. A complete website, designed and built, usually takes one to three weeks, depending on the scope and on how quickly I receive your content." },
+      { q: "Will my website work well on a phone?", a: "Yes. Every design is made mobile-first, because most visitors arrive on a phone. I check each page on small screens before it is handed over." },
+      { q: "Do I own the design and the website?", a: "Yes. You own the design. If I build the website too, at handover you also receive your code, your deployment and any accounts created for the project, so you are never locked in to me." },
     ],
     priceFrom: { amount: 199 },
   },
   {
-    slug: "web-development",
-    name: "Website Development",
-    h1: "Website Development Services",
-    metaTitle: "Website Development Melbourne | Custom Websites | VasDev",
+    slug: "web-design",
+    name: "Web Design",
+    h1: "Web Design Services",
+    metaTitle: "Web Design Melbourne | Custom Websites | VasDev",
     metaDescription:
       "Custom website development for Australian small businesses. Fast, mobile-friendly, search-ready websites from $299. Melbourne-based, serving Australia.",
     intro:
@@ -162,10 +163,10 @@ export const SERVICES: ServiceData[] = [
     priceFrom: { amount: 799 },
   },
   {
-    slug: "business-web-solutions",
-    name: "Business Web Solutions",
-    h1: "Business Website Solutions for Australian SMBs",
-    metaTitle: "Business Website Design Australia | SMB Sites | VasDev",
+    slug: "website-development",
+    name: "Website Development",
+    h1: "Website Development for Small Business",
+    metaTitle: "Website Development Australia | SMB Sites | VasDev",
     metaDescription:
       "Website solutions for Australian SMBs. Multi-page sites, easy content editing, SEO, contact forms. From $299 AUD.",
     intro:
@@ -181,7 +182,7 @@ export const SERVICES: ServiceData[] = [
       },
       {
         heading: "Business website packages",
-        body: "I offer three packages: a $199 landing page for a quick launch, a multi-page business site from $299 and an ecommerce store from $799. Each includes mobile-first design, basic SEO and a contact form. A Care plan from $59 a month covers hosting, backups and small edits.",
+        body: "There are three price levels: design only from $199 (no building), a complete multi-page business website from $299 and an ecommerce store from $799. Built websites include mobile-first design, basic SEO and a contact form. A Care plan from $59 a month covers hosting, backups and small edits.",
       },
     ],
     pricing: "landing-business-ecommerce",
@@ -226,39 +227,6 @@ export const SERVICES: ServiceData[] = [
       { q: "How do I know automation is worth it for me?", a: "How much time you save depends on how much of your week goes into repetitive admin. I estimate it with you before you pay for anything." },
     ],
     priceFrom: { amount: 99 },
-  },
-  {
-    slug: "cloud-devops",
-    name: "Cloud Hosting & Deployment",
-    h1: "Cloud Hosting & Deployment Services",
-    metaTitle: "Cloud Hosting Setup Melbourne | VasDev",
-    metaDescription:
-      "Cloud hosting setup and automatic deployment for Australian businesses. Reliable, cost-conscious and fully managed. From $149 AUD.",
-    intro:
-      "I set up cloud hosting for Australian businesses so your website or app runs reliably and costs what it should, from first setup to day-to-day running.",
-    h2Sections: [
-      {
-        heading: "Cloud hosting setup for small businesses",
-        body: "A wrongly sized cloud setup can cost far more than it should. I choose sensible sizes from the start, set up storage, databases and fast delivery for Australian visitors, and add billing alerts so there are no surprise invoices. If you already have an account with a cloud provider, I can review the bill and the setup first.",
-      },
-      {
-        heading: "Automatic deployment",
-        body: "Automatic deployment tests your site or app and publishes updates for you, so releases do not depend on someone remembering the right steps. That means fewer mistakes and safer updates. It is included in my website development packages.",
-      },
-      {
-        heading: "Backups and moving between hosts",
-        body: "I set your application up so that it runs the same way on a test copy and on the live site, and so that it can move between hosts without trouble. That makes it easier to grow later and to recover if something fails.",
-      },
-    ],
-    pricing: "devops",
-    schema: "CloudDevOps",
-    faqs: [
-      { q: "What does cloud hosting setup involve?", a: "I choose sensible sizes for your setup, configure storage and databases, set up fast delivery for Australian visitors and add billing alerts so there are no surprise invoices." },
-      { q: "How much does cloud setup cost?", a: "Setup starts from $149 AUD. The running costs of the hosting itself are paid to your cloud provider, and I help keep them as low as the setup allows." },
-      { q: "Can you review my current cloud bill?", a: "Yes. If you already have a cloud account, I can review the bill and the setup first and tell you where you are paying for more than you need." },
-      { q: "What is automatic deployment?", a: "It means your site or app is tested and published for you whenever there is an update, so releases do not depend on someone remembering the right steps." },
-    ],
-    priceFrom: { amount: 149 },
   },
   {
     slug: "shopify-stores",
@@ -384,141 +352,40 @@ export const LOCATIONS: LocationData[] = [
     locationNote:
       "Melbourne-based · Same timezone · Available for on-site meetings across Greater Melbourne",
   },
-  {
-    slug: "sydney",
-    name: "Sydney",
-    state: "NSW",
-    type: "remote",
-    suburbs: [
-      "CBD",
-      "Surry Hills",
-      "Newtown",
-      "Parramatta",
-      "North Sydney",
-      "Bondi",
-      "Chatswood",
-    ],
-    locationIntro:
-      "I work remotely with Sydney businesses through video calls, shared project boards and same-day replies during AEDT business hours. With no travel involved, you pay for the work and not for a Sydney office.",
-    locationNote:
-      "Remote-first · Same AEDT timezone · Fast turnaround · No Sydney agency prices",
-  },
-  {
-    slug: "brisbane",
-    name: "Brisbane",
-    state: "QLD",
-    type: "remote",
-    suburbs: ["CBD", "South Brisbane", "Fortitude Valley", "West End", "New Farm", "Paddington", "Indooroopilly", "Chermside"],
-    locationIntro:
-      "I build websites, Shopify stores and AI automation for Brisbane businesses remotely. Brisbane stays on AEST all year, so our working hours overlap for most of the year.",
-    locationNote:
-      "Remote-first · Brisbane runs on AEST · Fixed prices · No agency overhead",
-  },
-  {
-    slug: "perth",
-    name: "Perth",
-    state: "WA",
-    type: "remote",
-    suburbs: ["CBD", "Subiaco", "Fremantle", "Northbridge", "Joondalup", "Cottesloe", "Claremont", "Scarborough"],
-    locationIntro:
-      "Perth businesses work with me remotely, with calls scheduled around the two to three hour time difference so you still get same-day replies. Websites, Shopify stores and AI automation at fixed prices, without Perth agency overhead.",
-    locationNote:
-      "Remote-first · Perth is 2–3 hours behind Melbourne · Same-day replies · Fixed prices",
-  },
-  {
-    slug: "adelaide",
-    name: "Adelaide",
-    state: "SA",
-    type: "remote",
-    suburbs: ["CBD", "Glenelg", "Norwood", "Unley", "Prospect", "Mawson Lakes", "Henley Beach", "North Adelaide"],
-    locationIntro:
-      "Adelaide is only 30 minutes behind Melbourne, so working remotely with Adelaide businesses feels like working next door. I build websites, Shopify stores and AI automation with fixed prices agreed before any work starts.",
-    locationNote:
-      "Remote-first · Adelaide is 30 minutes behind Melbourne · Fixed prices · Fast turnaround",
-  },
-  {
-    slug: "canberra",
-    name: "Canberra",
-    state: "ACT",
-    type: "remote",
-    suburbs: ["City", "Braddon", "Kingston", "Belconnen", "Woden", "Gungahlin", "Manuka", "Fyshwick"],
-    locationIntro:
-      "I work with Canberra businesses, consultants and community organisations remotely, in the same timezone as Melbourne. Clear scoping, fixed prices and websites built to be fast, accessible and easy to find in search.",
-    locationNote:
-      "Remote-first · Same timezone as Melbourne · Fixed prices · Accessible, SEO-ready builds",
-  },
-  {
-    slug: "gold-coast",
-    name: "Gold Coast",
-    state: "QLD",
-    type: "remote",
-    suburbs: ["Surfers Paradise", "Broadbeach", "Burleigh Heads", "Southport", "Robina", "Coolangatta", "Palm Beach", "Nerang"],
-    locationIntro:
-      "Gold Coast service businesses, hospitality venues and retailers need websites that work on a phone first. I build them remotely, in a timezone that closely matches Melbourne, at fixed prices.",
-    locationNote:
-      "Remote-first · Gold Coast runs on AEST · Mobile-first builds · Fixed prices",
-  },
-  {
-    slug: "hobart",
-    name: "Hobart",
-    state: "TAS",
-    type: "remote",
-    suburbs: ["CBD", "Sandy Bay", "Battery Point", "North Hobart", "Glenorchy", "Kingston", "Bellerive", "Moonah"],
-    locationIntro:
-      "Hobart makers, producers and small businesses often sell to customers far beyond Tasmania. I build their websites and Shopify stores remotely, in the same timezone as Melbourne, with fixed prices and no agency overhead.",
-    locationNote:
-      "Remote-first · Same timezone as Melbourne · Shopify and website specialist · Fixed prices",
-  },
 ];
 
 export const SERVICE_LOCATION_INTROS: Record<string, Record<string, string>> = {
-  "web-design": {
+  "ui-ux-website-design": {
     melbourne:
       "I am based in Cheltenham, on Melbourne's bayside, so I can meet Melbourne businesses in person or work online. Melbourne customers usually compare a few businesses before they call, so I design sites that load quickly and make your services and prices easy to find.",
-    sydney:
-      "Sydney is a crowded market, and visitors compare several providers in minutes. I design websites for Sydney businesses that load fast, say clearly what you offer and are set up for Sydney-area searches. I work remotely in the same timezone, with calls and screen shares instead of site visits.",
   },
-  "web-development": {
+  "web-design": {
     melbourne:
       "I build custom websites for Melbourne businesses that want something faster and easier to maintain than a typical WordPress site. Because I work on my own, you pay for the development and not for agency overhead.",
-    sydney:
-      "Sydney businesses want a developer who delivers on time and on budget. I work remotely from Melbourne in the same timezone, so we talk during Sydney business hours, and the work is done by me, not passed to someone else.",
   },
   "seo-optimization": {
     melbourne:
       "Ranking in Melbourne searches means understanding how people look for local services and which suburbs they search from. I combine technical SEO with local search work, such as your Google Business Profile and suburb pages, to help the right Melbourne customers find you.",
-    sydney:
-      "Sydney is one of the most competitive SEO markets in Australia. I help Sydney businesses by fixing the technical basics, adding local schema markup and targeting suburb-level keywords. Agencies often bill monthly retainers for the same work.",
   },
   "ecommerce-solutions": {
     melbourne:
       "Melbourne's retailers and independent brands increasingly sell online first. I build ecommerce stores for Melbourne businesses with Australian payment gateways, GST-inclusive pricing and a checkout designed for phones.",
-    sydney:
-      "Sydney shoppers expect a polished, quick checkout, and traffic can spike around sales. I build ecommerce stores for Sydney businesses that are made to stay fast under load.",
   },
-  "business-web-solutions": {
+  "website-development": {
     melbourne:
       "From Brunswick cafes to Frankston tradespeople, Melbourne small businesses need websites that bring in enquiries as well as look good. That is what I build.",
-    sydney:
-      "Sydney small businesses compete in a tough market. Your website has to look credible quickly, answer the obvious questions and make it easy to get in touch. I build that remotely, at a fixed price.",
   },
   "ai-automation": {
     melbourne:
       "Melbourne hospitality, retail, trades and professional services businesses are using automation to cut repetitive admin. Because I am based locally, I can review your current workflows in person and then build automations, chatbots and CRM integrations that fit how you work.",
-    sydney:
-      "Sydney businesses move quickly and expect their systems to keep up. I build AI automation and automated workflows for Sydney companies remotely, in the same timezone. Customer enquiries, follow-ups and repetitive tasks can run on their own, without an agency's overhead.",
   },
   "shopify-stores": {
     melbourne:
       "Melbourne's independent retailers, makers and local brands are moving online. I am based in Cheltenham and set up Shopify stores for Melbourne businesses with GST and Australian shipping handled correctly, ready to be found in local and AI search.",
-    sydney:
-      "Sydney shoppers expect a fast, polished checkout. I set up Shopify stores for Sydney businesses remotely, in the same timezone, with clear communication and a launch-ready store at a fixed price.",
   },
   "geo-ai-search-optimisation": {
     melbourne:
       "More Melbourne customers now ask ChatGPT or Google AI for the best local provider instead of searching. I help Melbourne businesses give those tools clear, consistent information to cite, from suburb details to structured data and well-written FAQs.",
-    sydney:
-      "Sydney is crowded, and AI answers only name a few businesses. I work remotely with Sydney businesses to make their sites easier for AI search tools to read and cite, in the same timezone and without agency overhead.",
   },
   "business-software-automation": {
     melbourne:
@@ -528,35 +395,21 @@ export const SERVICE_LOCATION_INTROS: Record<string, Record<string, string>> = {
 
 /** City-specific body copy and questions for each service x city page. Every page has its own text. */
 export const SERVICE_LOCATION_EXTRAS: Record<string, Record<string, { body: string; faqs: { q: string; a: string }[] }>> = {
-  "web-design": {
+  "ui-ux-website-design": {
     "melbourne": {
-      body: "Design work for a Melbourne business starts with a look at who walks in or calls you today. Because I live in Cheltenham, I can sit down with you at your premises or a cafe, look at your signage, flyers and photos, and carry that style into the site. A landing page starts from $199 and usually takes about a week.",
+      body: "Design work for a Melbourne business starts with a look at who walks in or calls you today. Because I live in Cheltenham, I can sit down with you at your premises or a cafe, look at your signage, flyers and photos, and carry that style into the site. Design only starts from $199 and usually takes about a week. A complete website, designed and built, starts from $299.",
       faqs: [
         { q: "Will the design match my existing branding?", a: "Yes. I start from your logo, colours and any printed material you already have, so the site looks like the same business. If you have no branding yet, I suggest a simple palette and fonts for you to approve first." },
         { q: "Can I see the design before it is built?", a: "Yes. You receive a design of the main pages to approve before I build them, and requests for changes at that stage are included." },
       ],
     },
-    "sydney": {
-      body: "Visitors in Sydney compare a lot of similar businesses in a short time, so I design with one question in mind: can a stranger understand what you do and how to contact you within a few seconds? Everything is handled remotely. You send your logo and photos, we review the design together on a video call, and I adjust it before anything is built. Landing pages start from $199, and a full business website from $299.",
-      faqs: [
-        { q: "How do design approvals work when we are not in the same room?", a: "I share the design as a link or a screen share. You comment on it, I make the changes, and we repeat that until you are happy, within the revisions agreed in the quote." },
-        { q: "What do I need to send you to start?", a: "Your logo if you have one, a few photos of your work or premises, and the text for the main pages. If something is missing, I tell you what to prepare or help you write it." },
-      ],
-    },
   },
-  "web-development": {
+  "web-design": {
     "melbourne": {
       body: "A Melbourne business site has to show what you offer and make it easy to call or book, and it also has to appear when people search nearby. I build for those first. As I am in Cheltenham, I can meet in person in Melbourne or work by video, and you get a preview link while the site is being built.",
       faqs: [
         { q: "Can I meet you in person in Melbourne?", a: "Yes. I am based in Cheltenham and can meet Melbourne clients in person. Video calls work just as well if you prefer them." },
         { q: "How much does a website cost for a Melbourne business?", a: "Websites start from $299 AUD. Bigger projects with bookings, payments or custom features are quoted after a free consultation, and you see the full price before any work starts." },
-      ],
-    },
-    "sydney": {
-      body: "Sydney businesses often need a site that can grow later: more pages, a booking form or a link to the software they already use. I plan the structure with that in mind, so adding something later does not mean starting again. The work is remote, with a live preview link throughout, and I explain each decision in plain language. Websites start from $299.",
-      faqs: [
-        { q: "What happens if I want to add features after launch?", a: "Small additions can be quoted separately at a fixed price. Because the site is built with growth in mind, adding a page or a form does not usually mean a rebuild." },
-        { q: "Can you rebuild my existing Sydney website?", a: "Yes. I can update the design, improve the speed or rebuild the site from scratch, depending on what you have now and what you want from it." },
       ],
     },
   },
@@ -568,13 +421,6 @@ export const SERVICE_LOCATION_EXTRAS: Record<string, Record<string, { body: stri
         { q: "Can SEO help me appear in searches for my suburb?", a: "It can improve your chances. Suburb pages, a complete Google Business Profile and genuine reviews all help, but results depend on your competition and take a few months." },
       ],
     },
-    "sydney": {
-      body: "Ranking in Sydney means competing with many businesses that sell the same thing, so the first job is to find searches where you can realistically appear. I begin with an audit of your site, your Google Business Profile and your reviews, then choose a few service or suburb searches worth targeting instead of trying everything at once. Reporting is monthly, and I do not promise rankings.",
-      faqs: [
-        { q: "Should I focus on Sydney as a whole or on suburbs?", a: "For most local businesses, a suburb search such as Parramatta or Chatswood is easier to win than a search for all of Sydney. I check where your customers come from and target those areas first." },
-        { q: "What do you need from me to start an audit?", a: "Your website address and, if you have one, access to your Google Business Profile. I do the rest remotely and send you a list of fixes in order of importance." },
-      ],
-    },
   },
   "ecommerce-solutions": {
     "melbourne": {
@@ -584,27 +430,13 @@ export const SERVICE_LOCATION_EXTRAS: Record<string, Record<string, { body: stri
         { q: "How much does an online store for a Melbourne business cost?", a: "Custom ecommerce builds start from $799 AUD for up to 50 products, with cart, checkout and an Australian payment gateway. A Shopify store starts from $599 AUD. The price is agreed in writing first." },
       ],
     },
-    "sydney": {
-      body: "Sydney shoppers compare stores quickly, so a clear product page and a short checkout matter more than extra features. I work with Sydney store owners by video call and shared notes, and replies come the same business day because we share a timezone. Prices are in AUD with GST included, and delivery rules can be set for Sydney, interstate and overseas orders.",
-      faqs: [
-        { q: "Do you work with Sydney businesses without meeting in person?", a: "Yes. Everything is done by video call, messages and a shared preview link, and we share the same timezone, so replies come within the working day." },
-        { q: "What does a Sydney online store need before we start?", a: "Your product list with names, prices and photos, your logo and brand colours, and your shipping rules. If something is missing, I tell you what to prepare first." },
-      ],
-    },
   },
-  "business-web-solutions": {
+  "website-development": {
     "melbourne": {
       body: "Melbourne trades, clinics and local shops usually need the same few pages: what you do, where you work, a starting price and a clear way to book or call. The starting package covers up to five pages for $299, with extra pages at $50 each. I can meet in person to go through the questions customers ask you most often, and put those answers on the page.",
       faqs: [
         { q: "Which pages should a small Melbourne business start with?", a: "Most start with a home page, a page for each main service, an about page, a contact page and some proof such as reviews or past work. That fits within the five pages in the starting package." },
         { q: "Can you add pages later?", a: "Yes. Additional pages are $50 each, and I can add them whenever you are ready." },
-      ],
-    },
-    "sydney": {
-      body: "A Sydney small business website has to build trust quickly with people who do not know you yet. I put your strongest proof near the top, such as reviews, past work and a clear contact option, and explain the services below it. The project runs online with a preview link, and the starting package covers up to five pages for $299.",
-      faqs: [
-        { q: "How do you build trust on a business website?", a: "By showing real evidence early: genuine reviews, photos or examples of your work, your location and a phone number that is easy to find. I do not add made-up testimonials." },
-        { q: "Can I update the site myself?", a: "Yes, if you want to. I can set up an easy way to change text and images and show you how to make basic updates." },
       ],
     },
   },
@@ -616,13 +448,6 @@ export const SERVICE_LOCATION_EXTRAS: Record<string, Record<string, { body: stri
         { q: "What is a sensible first automation?", a: "Usually an automatic reply to new enquiries or a reminder before appointments. Both are simple, easy to test and save time quickly." },
       ],
     },
-    "sydney": {
-      body: "Sydney businesses that receive many enquiries need a quick first reply more than anything else. A chatbot on your website can answer the common questions and pass the rest to you, and an automation can send each new enquiry to your email or a spreadsheet. I build and test these remotely, and a simple chatbot starts from $99.",
-      faqs: [
-        { q: "How does a chatbot hand over to a person?", a: "It collects the visitor's name and contact details and sends them to you by email or into a spreadsheet, so you can reply personally to anything it cannot answer." },
-        { q: "Do I need to change my existing software?", a: "Usually not. The chatbot or automation connects to tools you already use, such as your website, email and spreadsheets." },
-      ],
-    },
   },
   "shopify-stores": {
     "melbourne": {
@@ -632,13 +457,6 @@ export const SERVICE_LOCATION_EXTRAS: Record<string, Record<string, { body: stri
         { q: "Who owns the Shopify account?", a: "You do. The store is created on your own Shopify account from the start, and the subscription is paid directly to Shopify." },
       ],
     },
-    "sydney": {
-      body: "Sydney shoppers expect a fast checkout and clear delivery details. I set up Shopify stores for Sydney businesses remotely: theme, products, payments, GST and shipping rates, with a preview link before launch. Delivery can be set separately for Sydney, the rest of Australia and overseas if you ship abroad. Stores start from $599.",
-      faqs: [
-        { q: "Can I offer different delivery prices for Sydney and the rest of Australia?", a: "Yes. Shopify lets you set shipping rates by region, so Sydney orders can have different options from interstate or overseas orders." },
-        { q: "What do I need to send before you start?", a: "Your logo, product names, prices and photos, and your shipping rules. A spreadsheet of products is fine." },
-      ],
-    },
   },
   "geo-ai-search-optimisation": {
     "melbourne": {
@@ -646,13 +464,6 @@ export const SERVICE_LOCATION_EXTRAS: Record<string, Record<string, { body: stri
       faqs: [
         { q: "How do I check what AI tools say about my Melbourne business?", a: "Ask ChatGPT, Perplexity and Google the questions your customers ask, for example who is a good plumber in your suburb, and note which businesses are named. I do this for you each month." },
         { q: "Can you guarantee my business will be named?", a: "No. Nobody can. I improve what the tools can read and trust, and I report which ones mention you." },
-      ],
-    },
-    "sydney": {
-      body: "Sydney has many businesses in every category, so AI tools tend to name the ones with the clearest information. I audit your pages and online details, fix inconsistencies and rewrite key pages so the answers are easy to quote. The work is remote, in the same timezone, and starts from $399 a month.",
-      faqs: [
-        { q: "What does the AI readiness check cover?", a: "Whether AI crawlers can reach your site, whether your business details match across the web, and whether your pages answer real customer questions in plain language." },
-        { q: "How long before AI tools mention my Sydney business?", a: "It varies. Updated pages can be read within weeks, but being named in AI answers also depends on your reviews and mentions elsewhere, which build over months." },
       ],
     },
   },

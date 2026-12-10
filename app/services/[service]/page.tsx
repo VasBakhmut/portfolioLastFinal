@@ -13,11 +13,11 @@ interface Props {
 // Hero image per service: original banners in /public/images/services.
 // File names carry the target keywords; alt text describes the picture.
 const SERVICE_IMAGES: Record<string, { src: string; alt: string }> = {
-  "web-design": {
+  "ui-ux-website-design": {
     src: "/images/services/web-design-services-australia.webp",
     alt: "Web designer's desk with a laptop and tablet showing a small business website layout, colour swatches and wireframe sketches",
   },
-  "web-development": {
+  "web-design": {
     src: "/images/services/website-development-melbourne.webp",
     alt: "Website development workstation with a code editor on one monitor and a website preview on another",
   },
@@ -29,17 +29,13 @@ const SERVICE_IMAGES: Record<string, { src: string; alt: string }> = {
     src: "/images/services/ecommerce-website-development-australia.webp",
     alt: "Online store product grid on a laptop and phone with a payment terminal and parcels ready to ship",
   },
-  "business-web-solutions": {
+  "website-development": {
     src: "/images/services/small-business-website-design-australia.webp",
     alt: "Laptop on a small business counter showing a multi-page business website with a contact form",
   },
   "ai-automation": {
     src: "/images/services/ai-chatbot-automation-melbourne.webp",
     alt: "AI chatbot conversation on a phone beside a laptop showing a connected workflow automation diagram",
-  },
-  "cloud-devops": {
-    src: "/images/services/cloud-hosting-setup-melbourne.webp",
-    alt: "Data centre aisle of server racks with a glowing network of connected cloud nodes",
   },
   "shopify-stores": {
     src: "/images/services/shopify-store-setup-australia.webp",
@@ -75,7 +71,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
       url: `https://www.vasdev.au/services/${service.slug}`,
       type: "website",
       locale: "en_AU",
-      images: [{ url: SERVICE_IMAGES[slug]?.src ?? SERVICE_IMAGES["web-development"].src, width: 1920, height: 720, alt: SERVICE_IMAGES[slug]?.alt }],
+      images: [{ url: SERVICE_IMAGES[slug]?.src ?? SERVICE_IMAGES["web-design"].src, width: 1920, height: 720, alt: SERVICE_IMAGES[slug]?.alt }],
     },
   };
 }
@@ -85,7 +81,7 @@ export default async function ServicePage({ params }: Props) {
   const service = getService(slug);
   if (!service) notFound();
 
-  const hero = SERVICE_IMAGES[slug] ?? SERVICE_IMAGES["web-development"];
+  const hero = SERVICE_IMAGES[slug] ?? SERVICE_IMAGES["web-design"];
 
   const jsonLd = {
     "@context": "https://schema.org",
@@ -125,7 +121,7 @@ export default async function ServicePage({ params }: Props) {
     })),
   };
 
-  const related = SERVICES.filter((s) => s.slug !== service.slug && s.slug !== "cloud-devops").slice(0, 4);
+  const related = SERVICES.filter((s) => s.slug !== service.slug).slice(0, 4);
 
   const breadcrumb = {
     "@context": "https://schema.org",

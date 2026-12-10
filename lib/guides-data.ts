@@ -189,7 +189,7 @@ export const GUIDES: Guide[] = [
       },
     ],
     related: [
-      { label: "Web development services", href: "/services/web-development" },
+      { label: "Web design services", href: "/services/web-design" },
       { label: "Website cost guide", href: "/guides/how-much-does-a-website-cost-in-australia" },
       { label: "Get a free quote", href: "/#contact" },
     ],
@@ -260,7 +260,7 @@ export const GUIDES: Guide[] = [
     ],
     related: [
       { label: "Shopify stores from $599", href: "/services/shopify-stores" },
-      { label: "Web development services", href: "/services/web-development" },
+      { label: "Web design services", href: "/services/web-design" },
       { label: "Website cost guide", href: "/guides/how-much-does-a-website-cost-in-australia" },
     ],
   },

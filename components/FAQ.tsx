@@ -368,32 +368,31 @@ export function FAQ() {
 										</button>
 
 										{/* Answer */}
-										<AnimatePresence initial={false}>
-											{isOpen && (
-												<motion.div
-													key='answer'
-													initial={{ height: 0, opacity: 0 }}
-													animate={{ height: 'auto', opacity: 1 }}
-													exit={{ height: 0, opacity: 0 }}
-													transition={{
-														duration: 0.3,
-														ease: [0.22, 1, 0.36, 1],
-													}}
-													style={{ overflow: 'hidden' }}
-												>
-													<p
-														style={{
-															margin: 0,
-															padding: '0 1.375rem 1.25rem',
-															fontSize: '0.875rem',
-															color: 'var(--text-secondary)',
-															lineHeight: 1.75,
-														}}
-														dangerouslySetInnerHTML={{ __html: item.a }}
-													/>
-												</motion.div>
-											)}
-										</AnimatePresence>
+										{/* Always in the DOM (collapsed when closed) so crawlers read every answer */}
+										<motion.div
+											initial={false}
+											animate={{
+												height: isOpen ? 'auto' : 0,
+												opacity: isOpen ? 1 : 0,
+											}}
+											transition={{
+												duration: 0.3,
+												ease: [0.22, 1, 0.36, 1],
+											}}
+											style={{ overflow: 'hidden' }}
+											inert={!isOpen}
+										>
+											<p
+												style={{
+													margin: 0,
+													padding: '0 1.375rem 1.25rem',
+													fontSize: '0.875rem',
+													color: 'var(--text-secondary)',
+													lineHeight: 1.75,
+												}}
+												dangerouslySetInnerHTML={{ __html: item.a }}
+											/>
+										</motion.div>
 									</div>
 								</ScrollReveal>
 							</div>

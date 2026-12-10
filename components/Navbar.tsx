@@ -5,11 +5,11 @@ import { motion, AnimatePresence } from "framer-motion";
 import { ThemeToggle } from "@/components/ui/ThemeToggle";
 
 const SERVICE_LINKS = [
+  { label: "UI/UX Website Design (Figma mockup only)", href: "/services/ui-ux-website-design" },
   { label: "Web Design", href: "/services/web-design" },
-  { label: "Web Development", href: "/services/web-development" },
   { label: "SEO Optimisation", href: "/services/seo-optimization" },
   { label: "Ecommerce Solutions", href: "/services/ecommerce-solutions" },
-  { label: "Business Web Solutions", href: "/services/business-web-solutions" },
+  { label: "Website Development", href: "/services/website-development" },
   { label: "AI Chatbots & Automation", href: "/services/ai-automation" },
   { label: "Shopify Stores", href: "/services/shopify-stores" },
   { label: "Business Software & Automation", href: "/services/business-software-automation" },

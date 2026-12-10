@@ -5,28 +5,28 @@ import { ScrollReveal } from "@/components/ui/ScrollReveal";
 
 const SERVICES = [
   {
-    slug: "web-design",
+    slug: "ui-ux-website-design",
     icon: (
       <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round">
         <rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18"/><path d="M9 3v6"/>
       </svg>
     ),
-    title: "Web Design",
+    title: "UI/UX Website Design",
     description: "Clean, modern, and conversion-focused website designs built mobile-first for Australian small businesses. Every design is tailored to your brand and built to perform.",
     color: "#ec4899",
-    priceHint: "from $199",
+    priceHint: "from $199 AUD",
   },
   {
-    slug: "web-development",
+    slug: "web-design",
     icon: (
       <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round">
         <rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M9 21V9"/>
       </svg>
     ),
-    title: "Website Development",
+    title: "Web Design",
     description: "Fast, accessible, and SEO-optimised websites and web applications &#8212; designed to convert visitors into customers.",
     color: "#06b6d4",
-    priceHint: "from $299",
+    priceHint: "from $299 AUD",
   },
   {
     slug: "seo-optimization",
@@ -38,7 +38,7 @@ const SERVICES = [
     title: "SEO Optimisation",
     description: "Technical SEO audits, structured data, Core Web Vitals improvements, and on-page strategy to get your business ranking on the first page in Melbourne and beyond.",
     color: "#10b981",
-    priceHint: "Free audit",
+    priceHint: "from $199 AUD",
   },
   {
     slug: "ecommerce-solutions",
@@ -53,16 +53,16 @@ const SERVICES = [
     priceHint: "from $799",
   },
   {
-    slug: "business-web-solutions",
+    slug: "website-development",
     icon: (
       <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round">
         <rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/>
       </svg>
     ),
-    title: "Business Web Solutions",
+    title: "Website Development",
     description: "Complete website packages for Australian SMBs &#8212; multi-page sites, easy content editing, contact forms, and SEO basics from a single point of contact.",
     color: "#3b82f6",
-    priceHint: "from $299",
+    priceHint: "from $299 AUD",
   },
   {
     slug: "ai-automation",

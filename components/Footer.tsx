@@ -147,7 +147,7 @@ export function Footer() {
                 Full-stack web developer &amp; business automation specialist helping Australian small businesses grow online.
               </p>
               <p style={{ fontSize: "0.75rem", color: "var(--text-secondary)", marginBottom: "1.25rem" }}>
-                Serving Melbourne CBD &#183; Bayside Melbourne &#183; Sydney &#183; Victoria &#183; Australia-wide
+                Based in Bayside Melbourne &#183; Serving all of Melbourne, Victoria and Australia-wide
               </p>
             </div>
 
@@ -179,8 +179,8 @@ export function Footer() {
               </h3>
               <ul style={{ listStyle: "none", margin: 0, padding: 0, display: "flex", flexDirection: "column", gap: "0.5rem" }}>
                 {[
+                  { label: "UI/UX Website Design (Melbourne)", href: "/services/ui-ux-website-design/melbourne" },
                   { label: "Web Design (Melbourne)", href: "/services/web-design/melbourne" },
-                  { label: "Website Development (Melbourne)", href: "/services/web-development/melbourne" },
                   { label: "AI Automation (Melbourne)", href: "/services/ai-automation/melbourne" },
                   { label: "SEO Optimisation", href: "/services/seo-optimization" },
                   { label: "Ecommerce Solutions", href: "/services/ecommerce-solutions" },
@@ -189,7 +189,7 @@ export function Footer() {
                   { label: "Website Cost Guide", href: "/guides/how-much-does-a-website-cost-in-australia" },
                   { label: "All Guides", href: "/guides" },
                   { label: "GEO & AI Search", href: "/services/geo-ai-search-optimisation" },
-                  { label: "Business Web Solutions", href: "/services/business-web-solutions" },
+                  { label: "Website Development", href: "/services/website-development" },
                 ].map((l) => (
                   <li key={l.href}>
                     <a
@@ -213,15 +213,7 @@ export function Footer() {
               <ul style={{ listStyle: "none", margin: 0, padding: 0, display: "flex", flexDirection: "column", gap: "0.5rem" }}>
                 {[
                   { label: "Melbourne", href: "/locations/melbourne" },
-                  { label: "Sydney", href: "/locations/sydney" },
-                  { label: "Brisbane", href: "/locations/brisbane" },
-                  { label: "Perth", href: "/locations/perth" },
-                  { label: "Adelaide", href: "/locations/adelaide" },
-                  { label: "Canberra", href: "/locations/canberra" },
-                  { label: "Gold Coast", href: "/locations/gold-coast" },
-                  { label: "Hobart", href: "/locations/hobart" },
-                  { label: "Web Design Melbourne", href: "/services/web-design/melbourne" },
-                  { label: "Web Design Sydney", href: "/services/web-design/sydney" },
+                  { label: "UI/UX Website Design Melbourne", href: "/services/ui-ux-website-design/melbourne" },
                   { label: "AI Automation Melbourne", href: "/services/ai-automation/melbourne" },
                 ].map((l) => (
                   <li key={l.href}>

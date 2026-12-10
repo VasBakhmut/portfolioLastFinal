@@ -16,74 +16,32 @@ const nextConfig: NextConfig = {
         destination: "/guides/wordpress-vs-shopify-vs-custom-website-australia",
         permanent: true,
       },
+      // Service pages were renamed: the built-website pages took the new names.
       {
-        source: "/services/web-design/brisbane",
-        destination: "/locations/brisbane",
+        source: "/services/web-development/:path*",
+        destination: "/services/web-design/:path*",
         permanent: true,
       },
       {
-        source: "/services/web-design/perth",
-        destination: "/locations/perth",
+        source: "/services/business-web-solutions/:path*",
+        destination: "/services/website-development/:path*",
+        permanent: true,
+      },
+      // Only Melbourne has city pages. Every other city URL goes to the page that still exists.
+      {
+        source: "/services/:service/:city(sydney|brisbane|perth|adelaide|canberra|gold-coast|hobart)",
+        destination: "/services/:service",
         permanent: true,
       },
       {
-        source: "/services/web-design/adelaide",
-        destination: "/locations/adelaide",
+        source: "/locations/:city(sydney|brisbane|perth|adelaide|canberra|gold-coast|hobart)",
+        destination: "/",
         permanent: true,
       },
+      // Cloud hosting service was removed.
       {
-        source: "/services/web-design/canberra",
-        destination: "/locations/canberra",
-        permanent: true,
-      },
-      {
-        source: "/services/web-design/gold-coast",
-        destination: "/locations/gold-coast",
-        permanent: true,
-      },
-      {
-        source: "/services/web-design/hobart",
-        destination: "/locations/hobart",
-        permanent: true,
-      },
-      {
-        source: "/services/shopify-stores/brisbane",
-        destination: "/locations/brisbane",
-        permanent: true,
-      },
-      {
-        source: "/services/shopify-stores/perth",
-        destination: "/locations/perth",
-        permanent: true,
-      },
-      {
-        source: "/services/shopify-stores/adelaide",
-        destination: "/locations/adelaide",
-        permanent: true,
-      },
-      {
-        source: "/services/shopify-stores/canberra",
-        destination: "/locations/canberra",
-        permanent: true,
-      },
-      {
-        source: "/services/shopify-stores/gold-coast",
-        destination: "/locations/gold-coast",
-        permanent: true,
-      },
-      {
-        source: "/services/shopify-stores/hobart",
-        destination: "/locations/hobart",
-        permanent: true,
-      },
-      {
-        source: "/services/cloud-devops/melbourne",
-        destination: "/services/cloud-devops",
-        permanent: true,
-      },
-      {
-        source: "/services/cloud-devops/sydney",
-        destination: "/services/cloud-devops",
+        source: "/services/cloud-devops/:path*",
+        destination: "/services/web-design",
         permanent: true,
       },
     ];

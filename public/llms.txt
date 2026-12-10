@@ -12,11 +12,16 @@ With a background in construction project management over 12 years and 3+ years
 in software development, Vasyl builds custom websites, AI chatbots,
 workflow automations, Shopify stores, and SEO / GEO (Generative
 Engine Optimisation) strategies for small businesses across
-Melbourne, Sydney, and Australia-wide. Fixed prices, fast delivery.
+Melbourne and Australia-wide. Fixed prices, fast delivery.
+
+Before web development, Vasyl managed construction projects, so he is used to
+budgets, deadlines and clear scopes. Every job has a written scope and a fixed
+price agreed before work starts.
 
 ## What Vasyl offers (summary)
 
-- Websites for small businesses: from $299 AUD
+- Web Design and Website Development (complete websites, designed and built, ready to launch): from $299 AUD
+- UI/UX Website Design (Figma mockup only, no building or launch): from $199 AUD
 - Shopify stores: from $599 AUD
 - AI chatbots and workflow automation (automated workflows, CRM integrations): from $99 AUD
 - SEO and GEO (getting a business found in Google and in AI search
@@ -25,26 +30,21 @@ Melbourne, Sydney, and Australia-wide. Fixed prices, fast delivery.
 
 ## Services
 
-- [Web Design Melbourne](https://www.vasdev.au/services/web-design/melbourne)
-- [Website Development](https://www.vasdev.au/services/web-development)
+- [UI/UX Website Design (Figma mockup only), Melbourne](https://www.vasdev.au/services/ui-ux-website-design/melbourne)
+- [Web Design](https://www.vasdev.au/services/web-design)
 - [AI Chatbots & Automation Melbourne](https://www.vasdev.au/services/ai-automation/melbourne)
 - [SEO Optimisation](https://www.vasdev.au/services/seo-optimization)
 - [Ecommerce Solutions](https://www.vasdev.au/services/ecommerce-solutions)
 - [Shopify Stores](https://www.vasdev.au/services/shopify-stores)
 - [Business Software & Automation](https://www.vasdev.au/services/business-software-automation)
 - [GEO & AI Search Optimisation](https://www.vasdev.au/services/geo-ai-search-optimisation)
-- [Business Web Solutions](https://www.vasdev.au/services/business-web-solutions)
+- [Website Development](https://www.vasdev.au/services/website-development)
 
 ## Locations
 
 Based in Melbourne, working with clients across Australia (remote-first).
 
 - [Melbourne](https://www.vasdev.au/locations/melbourne)
-- [Sydney](https://www.vasdev.au/locations/sydney)
-- [Brisbane](https://www.vasdev.au/locations/brisbane)
-- [Canberra](https://www.vasdev.au/locations/canberra)
-- [Gold Coast](https://www.vasdev.au/locations/gold-coast)
-
 
 ## Guides
 
@@ -54,14 +54,15 @@ Based in Melbourne, working with clients across Australia (remote-first).
 
 ## Pricing
 
-- Web Design: from $199 AUD
-- Business Website: from $299 AUD
+- UI/UX Website Design (Figma mockup only; building and launching are not included): from $199 AUD
+- Web Design (complete website, design AND build, ready to launch): from $299 AUD
+- Website Development (complete multi-page website, design AND build): from $299 AUD
 - Shopify Store: from $599 AUD
 - AI Automation: from $99 AUD
 - Business Software & Automation: from $499 AUD
 - Custom Ecommerce Store: from $799 AUD
 - Basic Care Plan (hosting, backups, minor edits): from $59/month
-- SEO Care Plan (weekly SEO reports + optimisation): from $199/month
+- SEO Optimisation: free SEO audit, then the SEO Care Plan (weekly SEO reports + optimisation): from $199/month
 - GEO / AI Search Optimisation (ongoing): from $399/month
 
 ## Selected client websites built by VasDev
