@@ -168,13 +168,13 @@ export const SERVICES: ServiceData[] = [
     h1: "Website Development for Small Business",
     metaTitle: "Website Development Australia | SMB Sites | VasDev",
     metaDescription:
-      "Website solutions for Australian SMBs. Multi-page sites, easy content editing, SEO, contact forms. From $299 AUD.",
+      "Website solutions for Australian SMBs. Multi-page sites, easy content editing, SEO, contact forms. From $399 AUD.",
     intro:
       "From a five-page business site to a larger site you can edit yourself, I build complete websites for Australian small and medium businesses that need more than a template but less than an enterprise project.",
     h2Sections: [
       {
         heading: "What does a business website cost in Australia?",
-        body: "A multi-page business website in Australia usually costs between $299 and $2,000, depending on the number of pages and the features. Mine start at $299 for up to 5 pages and include responsive design, a contact form, SEO basics and fast loading. Additional pages are $50 each.",
+        body: "A multi-page business website in Australia usually costs between $399 and $2,000, depending on the number of pages and the features. Mine start at $399 for up to 5 pages and include responsive design, a contact form, SEO basics and fast loading. Additional pages are $50 each.",
       },
       {
         heading: "What a small business website needs",
@@ -182,18 +182,18 @@ export const SERVICES: ServiceData[] = [
       },
       {
         heading: "Business website packages",
-        body: "There are three price levels: design only from $199 (no building), a complete multi-page business website from $299 and an ecommerce store from $799. Built websites include mobile-first design, basic SEO and a contact form. A Care plan from $59 a month covers hosting, backups and small edits.",
+        body: "There are three price levels: design only from $199 (no building), a complete multi-page business website from $399 and an ecommerce store from $799. Built websites include mobile-first design, basic SEO and a contact form. A Care plan from $59 a month covers hosting, backups and small edits.",
       },
     ],
     pricing: "landing-business-ecommerce",
     schema: "BusinessWeb",
     faqs: [
-      { q: "How much does a business website cost in Australia?", a: "A multi-page business website usually costs between $299 and $2,000, depending on the pages and features. Mine start at $299 for up to 5 pages, and additional pages are $50 each." },
+      { q: "How much does a business website cost in Australia?", a: "A multi-page business website usually costs between $399 and $2,000, depending on the pages and features. Mine start at $399 for up to 5 pages, and additional pages are $50 each." },
       { q: "How many pages does a small business website need?", a: "Most small businesses need a homepage, a page for each service or product, a contact page and some proof that you can be trusted, such as testimonials or past work. That fits within the 5 pages in my starting package." },
       { q: "Can I edit the website myself?", a: "Yes, if you want to. I can set up an easy way to change text and images, and I show you how to make basic updates yourself." },
       { q: "What happens after the website is launched?", a: "You get a full handover: your code, your deployment and any accounts created for the project. If you want ongoing help, a Care plan from $59 a month covers hosting, backups and small edits." },
     ],
-    priceFrom: { amount: 299 },
+    priceFrom: { amount: 399 },
   },
   {
     slug: "ai-automation",
@@ -433,7 +433,7 @@ export const SERVICE_LOCATION_EXTRAS: Record<string, Record<string, { body: stri
   },
   "website-development": {
     "melbourne": {
-      body: "Melbourne trades, clinics and local shops usually need the same few pages: what you do, where you work, a starting price and a clear way to book or call. The starting package covers up to five pages for $299, with extra pages at $50 each. I can meet in person to go through the questions customers ask you most often, and put those answers on the page.",
+      body: "Melbourne trades, clinics and local shops usually need the same few pages: what you do, where you work, a starting price and a clear way to book or call. The starting package covers up to five pages for $399, with extra pages at $50 each. I can meet in person to go through the questions customers ask you most often, and put those answers on the page.",
       faqs: [
         { q: "Which pages should a small Melbourne business start with?", a: "Most start with a home page, a page for each main service, an about page, a contact page and some proof such as reviews or past work. That fits within the five pages in the starting package." },
         { q: "Can you add pages later?", a: "Yes. Additional pages are $50 each, and I can add them whenever you are ready." },

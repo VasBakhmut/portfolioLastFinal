@@ -62,7 +62,7 @@ const SERVICES = [
     title: "Website Development",
     description: "Complete website packages for Australian SMBs &#8212; multi-page sites, easy content editing, contact forms, and SEO basics from a single point of contact.",
     color: "#3b82f6",
-    priceHint: "from $299 AUD",
+    priceHint: "from $399 AUD",
   },
   {
     slug: "ai-automation",

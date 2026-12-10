@@ -28,7 +28,7 @@ export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: {
     default: "Web Developer Australia | Websites, Shopify & AI | VasDev",
-    template: "%s — Vasyl Bakhmut",
+    template: "%s | VasDev",
   },
   description:
     "Melbourne-based web developer serving all of Australia: websites from $299, Shopify stores from $599, AI automation from $99. Fixed prices, fast delivery.",
@@ -129,7 +129,7 @@ const SITE_GRAPH = {
         name: "VasDev services",
         itemListElement: [
           offer("UI/UX Website Design (Figma mockup only)", `${ORIGIN}/services/ui-ux-website-design`, 199),
-          offer("Website Development", `${ORIGIN}/services/website-development`, 299),
+          offer("Website Development", `${ORIGIN}/services/website-development`, 399),
           offer("Shopify stores", `${ORIGIN}/services/shopify-stores`, 599),
           offer("Custom ecommerce", `${ORIGIN}/services/ecommerce-solutions`, 799),
           offer("AI chatbots and automation", `${ORIGIN}/services/ai-automation`, 99),

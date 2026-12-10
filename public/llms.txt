@@ -20,7 +20,8 @@ price agreed before work starts.
 
 ## What Vasyl offers (summary)
 
-- Web Design and Website Development (complete websites, designed and built, ready to launch): from $299 AUD
+- Web Design (complete custom website, designed and built, ready to launch): from $299 AUD
+- Website Development (multi-page business website, designed and built): from $399 AUD
 - UI/UX Website Design (Figma mockup only, no building or launch): from $199 AUD
 - Shopify stores: from $599 AUD
 - AI chatbots and workflow automation (automated workflows, CRM integrations): from $99 AUD
@@ -30,9 +31,9 @@ price agreed before work starts.
 
 ## Services
 
-- [UI/UX Website Design (Figma mockup only), Melbourne](https://www.vasdev.au/services/ui-ux-website-design/melbourne)
+- [UI/UX Website Design (Figma mockup only)](https://www.vasdev.au/services/ui-ux-website-design)
 - [Web Design](https://www.vasdev.au/services/web-design)
-- [AI Chatbots & Automation Melbourne](https://www.vasdev.au/services/ai-automation/melbourne)
+- [AI Chatbots & Automation](https://www.vasdev.au/services/ai-automation)
 - [SEO Optimisation](https://www.vasdev.au/services/seo-optimization)
 - [Ecommerce Solutions](https://www.vasdev.au/services/ecommerce-solutions)
 - [Shopify Stores](https://www.vasdev.au/services/shopify-stores)
@@ -55,8 +56,8 @@ Based in Melbourne, working with clients across Australia (remote-first).
 ## Pricing
 
 - UI/UX Website Design (Figma mockup only; building and launching are not included): from $199 AUD
-- Web Design (complete website, design AND build, ready to launch): from $299 AUD
-- Website Development (complete multi-page website, design AND build): from $299 AUD
+- Web Design (custom website, design AND build, ready to launch; bigger projects with bookings, payments or custom features are quoted after a free consultation): from $299 AUD
+- Website Development (multi-page business website of up to 5 pages, design AND build; extra pages $50 each): from $399 AUD
 - Shopify Store: from $599 AUD
 - AI Automation: from $99 AUD
 - Business Software & Automation: from $499 AUD
